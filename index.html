@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Wave on a String</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>Wave on a String</h1>
+
+
+<canvas id="waveCanvas" width="1000" height="300"></canvas>
+
+<div id="help" class="help">Click on the string to send a pulse (uses Amplitude + Damping).</div>
+
+<div class="controls">
+
+    <div class="control">
+        <label>Amplitude</label>
+        <input type="range" id="amplitude" min="10" max="100" value="40">
+    </div>
+
+    <div class="control">
+        <label>Tension</label>
+        <input type="range" id="speed" min="1" max="15" value="5">
+    </div>
+
+    <div class="control">
+        <label>Damping</label>
+        <input type="range" id="damping" min="0" max="0.05" step="0.001" value="0.005">
+    </div>
+
+    <div class="control">
+        <button id="pulseBtn">Send Pulse</button>
+    </div>
+
+</div>
+
+
+
+        <div class="extras">
+
+            <label>
+                <input type="checkbox" id="showRuler">
+                Show Ruler
+            </label>
+
+        </div>
+
+<script src="index.js"></script>
+
+</body>
+</html>
